@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{font-family:'Inter',sans-serif;color:#1C1412;background:#FAF8F5;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}input,select,textarea{outline:none}input:focus,select:focus,textarea:focus{border-color:#C69214!important;box-shadow:0 0 0 3px rgba(198,146,20,.12)}a{text-decoration:none}::selection{background:#ead5ac}
+@layer components{.card{@apply rounded-2xl border border-line bg-white shadow-soft}.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:opacity-40}.btn-primary{@apply btn bg-primary text-white hover:bg-[#752339] hover:shadow-lg}.btn-outline{@apply btn border border-line bg-white text-ink hover:border-gold hover:bg-[#fffaf1]}.btn-soft{@apply btn bg-[#F9F1E7] text-primary hover:bg-[#f1e3ce]}.field{@apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-[#9C9391]}.label{@apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-muted}.eyebrow{@apply text-xs font-bold uppercase tracking-[.17em] text-[#986E20]}.heading{@apply font-display text-2xl font-semibold tracking-tight text-ink md:text-3xl}.tag{@apply inline-flex items-center rounded-full bg-[#F6F2ED] px-2.5 py-1 text-[11px] font-semibold text-muted}.table-wrap{@apply overflow-x-auto rounded-2xl border border-line bg-white}.table{@apply w-full min-w-[650px] text-left text-sm}.table th{@apply whitespace-nowrap border-b border-line bg-[#FCFAF7] px-4 py-3 text-[11px] font-bold uppercase tracking-wide text-muted}.table td{@apply border-b border-[#F3EEE8] px-4 py-3.5 align-middle}.table tbody tr:hover{@apply bg-[#FDFBF8]}.navlink{@apply flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors}.navlink-on{@apply bg-white/10 text-white}.navlink-off{@apply text-[#BDB5B7] hover:bg-white/5 hover:text-white}}.stagger>*{animation:none}.stagger>*:nth-child(2){animation-delay:40ms}.stagger>*:nth-child(3){animation-delay:80ms}.stagger>*:nth-child(4){animation-delay:120ms}.stagger>*:nth-child(5){animation-delay:160ms}.stagger>*:nth-child(6){animation-delay:200ms}
+@media print{.no-print,aside,header,nav,button{display:none!important}body{background:white!important}.print-only{display:block!important}main{padding:0!important}.card{box-shadow:none!important;border:0!important}}.print-only{display:none}
+
+/* A restrained, consistently scaled enterprise interface for 10–13-inch tablets. */
+body{font-size:15px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,input,textarea,select{letter-spacing:-.01em}
+.heading{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(20px,2.2vw,25px);font-weight:700;letter-spacing:-.035em}
+.font-display{letter-spacing:-.025em}
+@media(max-width:767px){.heading{font-size:20px}.card{border-radius:14px}}
+@media print{header,aside,nav,.no-print,button{display:none!important}.print-order,.print-document{border:none!important;box-shadow:none!important}.print-document{padding:0!important}main{padding:0!important}.lg\:pl-\[244px\]{padding-left:0!important}body{background:white!important}}
+
+/* Clean enterprise typography and accessible touch targets. */
+:root{font-size:15px}
+body{line-height:1.5;background:#FAF8F5}
+.label{font-size:13px;letter-spacing:0;text-transform:none;color:#504540;font-weight:600}
+.field{font-size:14px;min-height:44px;border-radius:9px}
+.btn,.btn-primary,.btn-outline,.btn-soft{font-size:14px;min-height:41px;border-radius:9px;transition:background-color .14s,border-color .14s}
+.heading{font-size:clamp(24px,2vw,28px);line-height:1.25;font-weight:750}
+.eyebrow{font-size:12px;letter-spacing:.1em}
+.card{border-radius:12px}
+.navlink,.navlink-on,.navlink-off{transition:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* VIDASHA premium B2B workspace – restrained hierarchy, accessible focus, no decorative motion. */
+:root { --line:#E8DED5; --ink:#211915; --muted:#76675F; }
+body { color:var(--ink); background:#F8F6F3; font-size:15px; line-height:1.55; }
+.font-heading, h1, h2, h3 { font-family:'Plus Jakarta Sans','Inter',sans-serif; }
+.btn, .btn-primary, .btn-outline, .btn-soft { min-height:44px; font-weight:700; }
+button:focus-visible, a:focus-visible { outline:3px solid rgba(198,146,20,.6); outline-offset:3px; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline:2px solid rgba(198,146,20,.4); outline-offset:1px; }
+.card { border-color:#E8DED5; box-shadow:0 3px 16px rgba(45,29,20,.035); }
+@media print { .print-hidden { display:none!important; } }
+
+/* v3 editorial surfaces: legible typography, jewellery-inspired neutrals, no motion. */
+:root{--page:#F8F6F2;--primary:#5C1524;--gold:#B58C49;--line:#E7DED4}
+body{background:var(--page);color:#201916;font-size:15px}
+.card,.ui-surface{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 3px 18px rgba(51,26,20,.035)}
+.heading{font-size:clamp(26px,2.1vw,31px);letter-spacing:-.038em;line-height:1.22}
+.field{border-color:#DED4CA;border-radius:11px;min-height:47px;font-size:15px}
+.btn-primary,.btn-outline,.btn-soft{border-radius:11px;min-height:45px}
+.table th{font-size:12px;letter-spacing:.04em}
+.table td{font-size:14px}
+.brand-on-light,.brand-on-dark{background:transparent!important;box-shadow:none!important}
+@media(max-width:640px){.heading{font-size:25px}}
+
+/* v5 shell: the main column must lose its sidebar offset when printing invoices. */
+@media print{.app-main{padding-left:0!important}}
+
+
+/* v6 compact login and tablet layout: never clip forms to force a viewport fit. */
+.login-layout{min-height:100dvh;grid-template-rows:minmax(0,1fr)}
+.login-brand,.login-form-panel{min-width:0}
+.login-brand>div:nth-of-type(4){padding-top:clamp(12px,3vh,40px)}
+.login-brand h1{font-size:clamp(28px,3vw,40px);margin-top:16px}
+.login-brand p{margin-top:12px;font-size:14px;line-height:1.5}
+.login-brand ul{margin-top:20px;gap:12px}
+.login-card{padding:clamp(18px,3vw,30px)}
+.login-card h2{font-size:26px;margin-top:14px}
+.login-card>p:last-child{margin-top:16px;padding-top:12px}
+.login-form-panel>div:first-child{margin-bottom:16px}
+.login-form-panel>div:last-child>p{margin-top:12px}
+.app-main,.app-main main,.app-main main section,.app-main main article,.app-main main form,.app-main main .grid>*{min-width:0;max-width:100%}
+.app-main main{overflow-wrap:anywhere}
+.app-main main input,.app-main main select,.app-main main textarea{min-width:0;max-width:100%}
+.app-main main table{overflow-wrap:normal}
+@media (max-width:1279px){.app-main main{padding:18px 16px}.app-main main .heading{font-size:24px}.app-main main .btn{max-width:100%;white-space:normal}.app-main header{height:64px}}
+@media (max-height:780px){.login-brand>div:nth-of-type(4){padding-top:12px}.login-brand>div:last-child{padding-bottom:14px}.login-brand ul{margin-top:14px}.login-brand ul li{gap:10px}.login-brand h1{font-size:30px}.login-brand img{width:220px}.login-form-panel{padding-top:12px;padding-bottom:12px}.login-card .field{min-height:42px}.login-card .login-form{margin-top:14px}.buyer-start .card{padding:18px}.buyer-start .field{min-height:42px}}
+@media (max-width:480px){.app-main header{padding-left:8px;padding-right:8px;gap:6px}.app-main header>div{gap:6px}.app-main header>div:last-child>div:last-child{display:none}.login-card{padding:18px}.buyer-start{align-items:flex-start}}
